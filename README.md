@@ -19,9 +19,9 @@ Programação de Sistemas de Informação (TeSP PSI), Politécnico de Leiria, 20
 
 ## Team
 
-- Fernando Videira (FernandoJVideira)
-- JPTRON
-- Rodrigo Carreira (Rodrigoporextenso)
+- Fernando Videira ([@FernandoJVideira](https://github.com/FernandoJVideira))
+- João Ferreira ([@JPTRON](https://github.com/JPTRON))
+- Rodrigo Carreira ([@RFCarreira33](https://github.com/RFCarreira33))
 
 ## Stack
 
